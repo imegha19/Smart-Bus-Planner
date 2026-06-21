@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Find Your Route</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+    <style>
+
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+        }
+
+        body{
+
+            height:100vh;
+
+            background:
+            linear-gradient(
+                rgba(0,0,0,0.45),
+                rgba(0,0,0,0.45)
+            ),
+            url("/static/images/bus-bg.jpg.jpg");
+
+            background-size:cover;
+            background-position:center;
+
+            display:flex;
+            justify-content:center;
+            align-items:center;
+        }
+
+        .search-card{
+
+            width:420px;
+
+            padding:35px;
+
+            backdrop-filter:blur(12px);
+
+            background:rgba(255,255,255,0.18);
+            color: white;
+
+            border:1px solid rgba(255,255,255,0.15);
+
+            border-radius:25px;
+
+            text-align:center;
+
+            box-shadow:
+            0 20px 50px rgba(0,0,0,0.25);
+        }
+
+        .mood{
+
+            color:rgba(255,255,255,0.75);
+
+            font-family:'Poppins',sans-serif;
+
+            font-size:14px;
+
+            letter-spacing:1px;
+
+            margin-bottom:15px;
+        }
+
+        h1{
+
+            color:white;
+
+            font-family:
+            'Cormorant Garamond',
+            serif;
+
+            font-size:56px;
+
+            margin-bottom:15px;
+        }
+
+        .subtitle{
+
+            color:
+            rgba(255,255,255,0.85);
+
+            font-family:
+            'Poppins',
+            sans-serif;
+
+            margin-bottom:35px;
+
+            line-height:1.7;
+        }
+
+        input{
+
+            width:100%;
+
+            padding:16px;
+
+            margin-bottom:18px;
+
+            border:none;
+
+            border-radius:15px;
+
+            background:
+            rgba(255,255,255,0.15);
+
+            color:white;
+
+            font-size:16px;
+
+            backdrop-filter:blur(5px);
+        }
+
+        input::placeholder{
+
+            color:
+            rgba(255,255,255,0.75);
+        }
+
+        input:focus{
+
+            outline:none;
+
+            background:
+            rgba(255,255,255,0.22);
+        }
+
+        button{
+
+            width:100%;
+
+            padding:16px;
+
+            border:none;
+
+            border-radius:15px;
+
+            background:
+            rgba(255,255,255,0.2);
+
+            color:white;
+
+            font-size:16px;
+
+            cursor:pointer;
+
+            transition:0.3s;
+        }
+
+        button:hover{
+
+            background:
+            rgba(255,255,255,0.3);
+
+            transform:
+            translateY(-2px);
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <div class="search-card">
+
+        <p class="mood">
+            Good Evening, Traveller
+        </p>
+
+        <h1>
+            Find Your Route
+        </h1>
+
+        <p class="subtitle">
+            Where would you like to go today?
+        </p>
+
+        <form action="/search" method="POST">
+
+            <input
+                type="text"
+                name="source"
+                placeholder="Enter Source"
+                required>
+
+            <input
+                type="text"
+                name="destination"
+                placeholder="Enter Destination"
+                required>
+
+            <button type="submit">
+                Find My Bus
+            </button>
+
+        </form>
+
+    </div>
+
+</body>
+
+</html>

@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Bus Planner</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+    <style>
+
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+        }
+
+        body{
+
+            height:100vh;
+
+            background:
+            linear-gradient(
+                rgba(0,0,0,0.35),
+                rgba(0,0,0,0.35)
+            ),
+            url("/static/images/bus-bg.jpg.jpg");
+
+            background-size:cover;
+            background-position:center;
+            background-repeat:no-repeat;
+
+            display:flex;
+            justify-content:center;
+            align-items:center;
+
+            overflow:hidden;
+        }
+
+        .content{
+
+            text-align:center;
+            color:white;
+
+            padding:40px;
+        }
+
+        h1{
+
+            font-family:'Cormorant Garamond', serif;
+
+            font-size:90px;
+
+            font-weight:600;
+
+            letter-spacing:2px;
+
+            text-shadow:
+            0 5px 25px rgba(0,0,0,0.4);
+
+            margin-bottom:20px;
+        }
+
+        .line{
+
+            width:120px;
+            height:2px;
+
+            background:white;
+
+            margin:0 auto 30px auto;
+
+            opacity:0.7;
+        }
+
+        .subtitle{
+
+            font-family:'Poppins', sans-serif;
+
+            font-size:20px;
+
+            line-height:1.8;
+
+            margin-bottom:40px;
+
+            color:rgba(255,255,255,0.9);
+        }
+
+        .btn{
+
+            display:inline-block;
+
+            padding:16px 40px;
+
+            border:1px solid rgba(255,255,255,0.6);
+
+            border-radius:50px;
+
+            text-decoration:none;
+
+            color:white;
+
+            font-family:'Poppins', sans-serif;
+
+            transition:0.3s ease;
+
+            backdrop-filter:blur(5px);
+        }
+
+        .btn:hover{
+
+            background:rgba(255,255,255,0.15);
+
+            transform:translateY(-3px);
+        }
+
+        .footer{
+
+            margin-top:35px;
+
+            font-family:'Poppins', sans-serif;
+
+            font-size:14px;
+
+            color:rgba(255,255,255,0.8);
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <div class="content">
+
+        <h1>Smart Bus Planner</h1>
+
+        <div class="line"></div>
+
+        <p class="subtitle">
+            Find your route.<br>
+            Keep the journey.
+        </p>
+
+        <a href="/search-page" class="btn"></a>
+            Start Journey →
+        </a>
+
+        <div class="footer">
+            Travel softly • Arrive confidently
+        </div>
+
+    </div>
+
+</body>
+</html>

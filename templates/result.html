@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Available Buses</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+    <style>
+
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+        }
+
+        body{
+
+            background:
+            linear-gradient(
+                rgba(0,0,0,0.45),
+                rgba(0,0,0,0.45)
+            ),
+            url("/static/images/bus-bg.jpg.jpg");
+
+            background-size:cover;
+            background-position:center;
+
+            font-family:'Poppins',sans-serif;
+
+            min-height:100vh;
+
+            display:flex;
+            justify-content:center;
+            align-items:flex-start;
+
+            padding:50px 20px;
+
+            overflow-y:auto;
+        }
+
+        .container{
+
+            width:700px;
+
+            backdrop-filter:blur(12px);
+
+            background:rgba(255,255,255,0.08);
+
+            border:1px solid rgba(255,255,255,0.15);
+
+            border-radius:25px;
+
+            padding:40px;
+        }
+
+        h1{
+
+            text-align:center;
+
+            color:white;
+
+            font-size:70px;
+
+            font-family:'Cormorant Garamond',serif;
+
+            margin-bottom:30px;
+        }
+
+        .bus-card{
+
+            background:rgba(255,255,255,0.12);
+
+            padding:25px;
+
+            border-radius:20px;
+
+            margin-bottom:20px;
+
+            color:white;
+
+            backdrop-filter:blur(8px);
+        }
+
+        .recommended{
+
+            border:2px solid rgba(255,215,0,0.4);
+
+            background:
+            rgba(255,215,0,0.08);
+
+            box-shadow:
+            0 0 20px rgba(255,215,0,0.15);
+        }
+
+        .bus-number{
+
+            font-size:22px;
+
+            font-weight:bold;
+
+            margin-bottom:15px;
+        }
+
+        .route{
+
+            font-size:18px;
+
+            margin-bottom:15px;
+        }
+
+        .time{
+
+            font-size:16px;
+
+            line-height:1.8;
+
+            opacity:0.95;
+        }
+
+        .section-title{
+
+            color:white;
+
+            text-align:center;
+
+            margin-bottom:20px;
+
+            font-size:20px;
+
+            letter-spacing:1px;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Available Buses</h1>
+
+    <div class="section-title">
+        ⭐ Best Option For Your Journey
+    </div>
+
+    <div class="bus-card recommended">
+
+        <div class="bus-number">
+            ⭐ Recommended Bus {{ recommended_bus[1] }}
+        </div>
+
+        <div class="route">
+            {{ recommended_bus[2] }} → {{ recommended_bus[3] }}
+        </div>
+
+        <div class="time">
+            Departure: {{ recommended_bus[4] }}
+            <br>
+            Arrival: {{ recommended_bus[5] }}
+        </div>
+
+    </div>
+
+    {% for bus in buses %}
+
+    <div class="bus-card">
+
+        <div class="bus-number">
+            🚌 Bus {{ bus[1] }}
+        </div>
+
+        <div class="route">
+            {{ bus[2] }} → {{ bus[3] }}
+        </div>
+
+        <div class="time">
+            Departure: {{ bus[4] }}
+            <br>
+            Arrival: {{ bus[5] }}
+        </div>
+
+    </div>
+
+    {% endfor %}
+
+</div>
+
+</body>
+
+</html>

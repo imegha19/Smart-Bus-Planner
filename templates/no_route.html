@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Route Not Found</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+    <style>
+
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+        }
+
+        body{
+
+            height:100vh;
+
+            background:
+            linear-gradient(
+                rgba(0,0,0,0.45),
+                rgba(0,0,0,0.45)
+            ),
+            url("/static/images/bus-bg.jpg.jpg");
+
+            background-size:cover;
+            background-position:center;
+
+            display:flex;
+            justify-content:center;
+            align-items:center;
+
+            font-family:'Poppins',sans-serif;
+        }
+
+        .card{
+
+            width:450px;
+
+            padding:40px;
+
+            text-align:center;
+
+            backdrop-filter:blur(12px);
+
+            background:rgba(255,255,255,0.08);
+
+            border:1px solid rgba(255,255,255,0.15);
+
+            border-radius:25px;
+        }
+
+        h1{
+
+            color:white;
+
+            font-family:'Cormorant Garamond',serif;
+
+            font-size:50px;
+
+            margin-bottom:15px;
+        }
+
+        p{
+
+            color:rgba(255,255,255,0.9);
+
+            margin-bottom:30px;
+
+            line-height:1.8;
+        }
+
+        a{
+
+            text-decoration:none;
+
+            padding:14px 28px;
+
+            border-radius:15px;
+
+            background:rgba(255,255,255,0.18);
+
+            color:white;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <div class="card">
+
+        <h1>😔</h1>
+
+        <h1>Route Not Found</h1>
+
+        <p>
+            We couldn't find a bus for this route.
+            <br>
+            Try another source or destination.
+        </p>
+
+        <a href="/search-page">
+            Search Again
+        </a>
+
+    </div>
+
+</body>
+
+</html>
